@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborative Sparks - Delegation Canvas Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: flex;
+        }
+        .slide-content {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col items-center justify-center min-h-screen p-4">
+
+    <div id="presentation-container" class="w-full max-w-4xl aspect-[16/9] bg-white rounded-xl shadow-2xl overflow-hidden flex flex-col relative">
+
+        <!-- Slide 1: Title / Framing -->
+        <div id="slide-1" class="slide active w-full h-full flex-col justify-center items-center text-center p-12 slide-content">
+            <div class="bg-sky-100 text-sky-800 py-1 px-3 rounded-full text-sm font-medium mb-4">
+                A Delegation Canvas Proposal for ODIN
+            </div>
+            <h1 class="text-5xl md:text-6xl font-bold text-slate-900">Collaborative Sparks</h1>
+            <p class="mt-4 text-xl md:text-2xl text-slate-600">“A living pattern library for healthy collaboration”</p>
+        </div>
+
+        <!-- Slide 2: The Primary Driver -->
+        <div id="slide-2" class="slide w-full h-full flex-col justify-center items-center text-center p-12 slide-content">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">The Primary Driver (Why We Exist)</h2>
+            <p class="text-lg md:text-xl text-slate-700 max-w-3xl leading-relaxed">
+                Collaboration is hard. What looks like “people problems” are often recurring <span class="font-semibold text-sky-600">pattern problems</span>.
+            </p>
+            <p class="mt-6 text-lg md:text-xl text-slate-700 max-w-3xl leading-relaxed bg-slate-100 p-6 rounded-lg">
+                <strong>Collaborative Sparks</strong> exists to create and sustain a living pattern library for healthy collaboration, so that communities in ODIN and beyond can share wisdom, recognize recurring tensions, and cultivate practices that support resilient, adaptive, and human-centered collaboration.
+            </p>
+        </div>
+
+        <!-- Slide 3: Responsibilities, Constraints, Challenges -->
+        <div id="slide-3" class="slide w-full h-full flex-col justify-center p-10 md:p-12 slide-content">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-8">The Shape of the Domain</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                <div class="bg-rose-50 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-rose-800 mb-2">Responsibilities</h3>
+                    <ul class="list-disc list-inside text-rose-900 space-y-1">
+                        <li>Steward pattern library</li>
+                        <li>Maintain tension registry</li>
+                        <li>Develop website/app</li>
+                        <li>Support contributors</li>
+                    </ul>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-amber-800 mb-2">Constraints</h3>
+                    <ul class="list-disc list-inside text-amber-900 space-y-1">
+                        <li>Alexandrian pattern form</li>
+                        <li>Iterative, not final</li>
+                        <li>Aligned with ODIN values</li>
+                        <li>Avoid information silos</li>
+                        <li>Acknowledge resource limits</li>
+                    </ul>
+                </div>
+                <div class="bg-indigo-50 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-indigo-800 mb-2">Challenges</h3>
+                    <ul class="list-disc list-inside text-indigo-900 space-y-1">
+                        <li>Structure vs. authentic voice</li>
+                        <li>Newcomer onboarding</li>
+                        <li>Coherence vs. diversity</li>
+                        <li>Building adoption momentum</li>
+                        <li>Balancing UX complexity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Resources & Interfaces -->
+        <div id="slide-4" class="slide w-full h-full flex-col justify-center p-10 md:p-12 slide-content">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-8">How We Work with ODIN</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <div class="mb-6">
+                        <h3 class="font-bold text-lg text-emerald-800 mb-2">Resources</h3>
+                        <ul class="list-disc list-inside text-emerald-900 bg-emerald-50 p-4 rounded-lg space-y-1">
+                            <li>6 months of experimentation</li>
+                            <li>Pattern & architecture drafts</li>
+                            <li>Engaged contributor group</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-cyan-800 mb-2">Interfaces</h3>
+                        <ul class="list-disc list-inside text-cyan-900 bg-cyan-50 p-4 rounded-lg space-y-1">
+                            <li>Governance App</li>
+                            <li>Tech & Design Circle</li>
+                            <li>Evaluation & Research</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-slate-100 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-slate-800 mb-3">Decision Scope</h3>
+                    <div class="space-y-3">
+                        <div class="p-3 bg-white rounded">
+                            <p class="font-semibold text-green-700">Autonomous</p>
+                            <p class="text-sm text-slate-600">Library content, pattern form, curation process, UX experiments.</p>
+                        </div>
+                        <div class="p-3 bg-white rounded">
+                            <p class="font-semibold text-yellow-700">Consult</p>
+                            <p class="text-sm text-slate-600">Integration with other ODIN tools, funding requests.</p>
+                        </div>
+                         <div class="p-3 bg-white rounded">
+                            <p class="font-semibold text-red-700">Escalate</p>
+                            <p class="text-sm text-slate-600">Questions impacting ODIN's core identity or values.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: The Ask & Acknowledgements -->
+        <div id="slide-5" class="slide w-full h-full flex-col justify-center p-10 md:p-12 slide-content">
+             <h2 class="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-8">The Ask & Acknowledgements</h2>
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                <div class="bg-sky-100 p-8 rounded-lg text-center">
+                    <h3 class="font-bold text-xl text-sky-900 mb-3">Our Proposal</h3>
+                    <p class="text-lg text-sky-800 mb-4">
+                        We seek consent to establish <strong>Collaborative Sparks</strong> as an official ODIN domain.
+                    </p>
+                    <div class="bg-white/70 p-3 rounded-md text-slate-700">
+                        <p class="font-medium">Optional:</p>
+                        <p>Set a review point after 3 months to evaluate progress and integration.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-100 p-6 rounded-lg">
+                    <h3 class="font-bold text-xl text-slate-800 mb-4">Acknowledgements</h3>
+                    <div class="space-y-3 text-sm">
+                       <p><strong class="font-semibold text-slate-900">Nori</strong> — Source, original vision, generous space for sub-sources.</p>
+                       <p><strong class="font-semibold text-slate-900">Newman</strong> — Keeping the lights on (site & tools), curiosity and enabling spirit.</p>
+                       <p><strong class="font-semibold text-slate-900">Randall</strong> — Incisive questions and practical grounding, making sure it “just works.”</p>
+                    </div>
+                </div>
+             </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="absolute bottom-4 right-4 flex items-center space-x-2">
+             <span id="slide-counter" class="text-sm text-slate-500 font-medium">1 / 5</span>
+            <button id="prev-btn" class="bg-white/50 backdrop-blur-sm hover:bg-slate-200 text-slate-600 p-2 rounded-full disabled:opacity-50 disabled:cursor-not-allowed">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button id="next-btn" class="bg-white/50 backdrop-blur-sm hover:bg-slate-200 text-slate-600 p-2 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const slideCounter = document.getElementById('slide-counter');
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            slideCounter.textContent = `${index + 1} / ${totalSlides}`;
+            prevBtn.disabled = index === 0;
+            nextBtn.disabled = index === totalSlides - 1;
+        }
+
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < totalSlides - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextBtn.click();
+            } else if (e.key === 'ArrowLeft') {
+                prevBtn.click();
+            }
+        });
+
+        showSlide(currentSlide);
+    </script>
+</body>
+</html>
